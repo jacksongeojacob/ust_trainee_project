@@ -2,6 +2,8 @@
 def main() -> None:
 """Run the application."""
 print("UST Trainee Project started.")
+batch = get_batch_info()
+print(f"Batch: {batch['batch_name']}, trainees: {batch['trainee_count']}, start: {batch['start_date']}")
 
 def get_batch_info() -> dict:
 """Return details about the current trainee batch."""
