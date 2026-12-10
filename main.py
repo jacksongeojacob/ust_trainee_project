@@ -12,5 +12,9 @@ return {
 "trainee_count": 24,
 "start_date": "2026-12-01",
 }
+def get_summary() -> str:
+"""Return a one-line summary of the trainee batch."""
+info = get_batch_info()
+return f"{info['batch_name']} ({info['trainee_count']} trainees) -- starts {info['start_date']}"
 if __name__ == '__main__':
 main()
