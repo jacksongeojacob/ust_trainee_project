@@ -1,4 +1,4 @@
-"""UST Trainee Project -- entry point."""
+"""UST Trainee Project -- Sprint 1 build."""
 def main() -> None:
 """Run the application."""
 print("UST Trainee Project started.")
